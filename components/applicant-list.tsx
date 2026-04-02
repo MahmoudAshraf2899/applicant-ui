@@ -29,7 +29,7 @@ export default function ApplicantListPage() {
   const [showForm, setShowForm] = useState(false);
   const [searchTerm, setSearchTerm] = useState("");
   const [filterStatus, setFilterStatus] = useState<"all" | "hired" | "pending">(
-    "all"
+    "all",
   );
 
   // --- Fetch applicants whenever page/size changes ---
@@ -79,7 +79,7 @@ export default function ApplicantListPage() {
         </div>
         <Button onClick={() => setShowForm(true)}>
           <Plus className="h-4 w-4 mr-2" />
-          Add Applicant
+          Add Applicant ---
         </Button>
       </div>
 
